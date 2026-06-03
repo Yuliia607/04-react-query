@@ -17,7 +17,9 @@ import type { Movie } from "../../types/movie";
 
 import css from "./App.module.css";
 
+console.log("ReactPaginate =", ReactPaginate);
 const App = () => {
+  
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
 
@@ -36,6 +38,7 @@ const App = () => {
   const totalPages = data?.total_pages ?? 0;
 
   const handleSearch = (newQuery: string) => {
+    console.log("Search:", newQuery);
     setQuery(newQuery);
     setPage(1);
   };
